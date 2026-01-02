@@ -1,0 +1,5 @@
+pandas
+numpy
+
+
+-e.  # this will help to install the requiremnt.txt file with setup.py file using a single command pip install -r requirements.txt
