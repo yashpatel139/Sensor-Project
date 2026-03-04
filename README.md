@@ -1,1 +1,1 @@
-Machine Leraning Project
+Machine Leraning Sensor Project
